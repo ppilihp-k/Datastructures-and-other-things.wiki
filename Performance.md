@@ -1,0 +1,2 @@
+# Makros
+In manchen Situationen können Makros entscheidende Performance-Vorteile bringen. In konstanten Ausdrücken können Vergleichsarbeiten an den Compiler abgegeben werden, die später zur Laufzeit nicht mehr getestet werden müssen. Das ist zum Beispiel in Template Klassen oder Funktionen nützlich (siehe bitmanipulation.h Methoden setBlockEnv und getBlockEnv).
